@@ -5,9 +5,8 @@
 - **연구자**: 12222702 김아린 (인하대학교 국제통상학과 주전공 / 산업경영공학과 복수전공)
 - **과제 구분**: 2026 캡스톤 디자인(종합설계) 최종 제출물
 - **집계 데이터 기간**: 2025-04-01 ~ 2025-10-30 (GTEP 실무 운영 데이터 비식별화 반영)
-- **발표 영상 (YouTube)**: `[여기에 YouTube 업로드 링크 붙여넣기]`
+- **발표 영상 (YouTube)**: https://youtu.be/zxkzEAi1u1I
 - **백엔드 DB (Google Sheets)**: [산공X국통 종설_멀티채널 모바일 SCM 백엔드 DB](https://docs.google.com/spreadsheets/d/1dUcdrxnfWkbpdGTZr9x7-fLgJiARYFdRE9AA924QIZU/edit)
-- **최종 보고서**: `docs/최종보고서.pdf` ([Google Docs 보기](https://www.google.com/search?q=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F1Do8gRkcPS5C98BDMKHjybKGirhIqDTaOSRJr9hk770I%2Fedit))
 
 ---
 
@@ -85,8 +84,8 @@ multichannel-mobile-scm/
 
 ```bash
 # 1. 저장소 복제
-git clone https://github.com/[여기에_GitHub_아이디]/[여기에_저장소명].git
-cd [여기에_저장소명]
+git clone https://github.com/aaaaaarinkim/multichannel-mobile-scm.git
+cd multichannel-mobile-scm
 
 # 2. 필수 패키지 설치 (필요 시)
 pip install numpy pandas matplotlib
