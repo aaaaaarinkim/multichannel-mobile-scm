@@ -28,7 +28,7 @@
 - **Amazon US**: 일별 대시보드 34건, 총 주문 35개, 매출액 US$592.55
 - **보충 리드타임 (`L`)**: 국내 협력 제조사 발주 → 국내 중앙창고 검수·입고 완료 기준 **평균 7일, 표준편차 1.2일** (해외 고객 배송기간 5~7일은 SLA 지표로 분리 관리)
 
-> **데이터 보안 안내**: 저장소 내 CSV 샘플은 구매자 이름·연락처·주소 등 개인정보 및 API 키를 제거한 비식별화 데이터만 포함합니다.
+> **데이터 보안 안내**: 저장소 내 데이 샘플은 구매자 이름·연락처·주소 등 개인정보 및 API 키를 제거한 비식별화 데이터만 포함합니다.
 
 ---
 
@@ -40,13 +40,13 @@ multichannel-mobile-scm/
 ├── appsheet/
 │   └── formulas.md            # ERD, Google Sheets 통제 수식, AppSheet 검증·Action 로직
 ├── data/
-│   ├── qoo10_sample.csv       # Qoo10 JP 주문 데이터 (비식별화)
-│   ├── amazon_sample.csv      # Amazon US 판매 실적 데이터 (비식별화)
-│   └── scm_parameters.csv     # SKU별 d, SS, ROP, S, MOQ, PackSize 모수
+│   ├── qoo10_sample.xlsx       # Qoo10 JP 주문 데이터 (비식별화)
+│   ├── amazon_sample.pdf      # Amazon US 판매 실적 데이터 (비식별화)
+│   └── scm_parameters.xlsx     # SKU별 d, SS, ROP, S, MOQ, PackSize 모수
 ├── code/
 │   └── simulation.py          # 30일 × 500회 몬테카를로 비교 시뮬레이션 코드
 └── docs/
-    └── 최종보고서.pdf          # 최종 설계 보고서 (11p)
+    └── 12222702 김아린_최종보고서.pdf          # 최종 설계 보고서 (11p)
 ```
 
 ---
@@ -76,7 +76,7 @@ multichannel-mobile-scm/
 
 - **전 SKU 결품률 0.15% 이하** 억제
 - **평균 보유 재고 57.9% ~ 67.5% 감축**
-- **30일 발주 횟수 5~7회 → 1~2회**로 안정화 (69.7% ~ 83.9% 절감)
+- **30일 발주 횟수 5–7회 → 1–2회**로 안정화로 안정화 (69.7% ~ 83.9% 절감)
 
 ---
 
